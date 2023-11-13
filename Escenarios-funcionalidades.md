@@ -229,9 +229,9 @@ _When:_
 
 * Generar un título aleatorio para la página usando Faker y lo escribe en el campo de título.
 * Generar un contenido aleatorio para la página.
-* Abre el menú de configuración de la página.
-* Selecciona la opción para eliminar la página.
-* Confirma la eliminación de la página.
+* Abrir el menú de configuración de la página.
+* Seleccionar la opción para eliminar la página.
+* Confirmar la eliminación de la página.
 
 _Then:_
 
@@ -243,8 +243,8 @@ _When:_
 
 * Generar un título aleatorio para la página usando Faker y lo escribe en el campo de título.
 * Generar un contenido aleatorio para la página.
-* Abre el menú de configuración de la página.
-* Selecciona la opción para eliminar la página.
+* Abrir el menú de configuración de la página.
+* Seleccionar la opción para eliminar la página.
 * En el diálogo de confirmación, selecciona "Cancelar" para abortar la eliminación de la página.
 * Regresa a la lista principal de páginas.
 
@@ -271,7 +271,7 @@ _Then:_
 
 _When:_
 
-* Filtra por autor
+* Filtrar por autor
 
 _Then:_
 
@@ -279,7 +279,7 @@ _Then:_
 
 _When:_
 
-* Filtra por type y busca los 'published'
+* Filtrar por type y busca los 'published'
 
 _Then:_
 
@@ -287,3 +287,29 @@ _Then:_
 
 # 9 Motor de Búsqueda
 ## 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
+
+_Given:_
+
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
+* Iniciar sesión en Ghost CMS.
+* Navegar a la sección de Pages/blog.
+
+_When:_
+
+* Escribir el titulo del Post, utilizar datos de Faker para generar este dato.
+* Escribir el Contenido del Post, utilizar datos de Faker para generar este dato.
+* Abrir el menú de configuración del blog.
+* Seleccionar la opción de meta data.
+
+_Then:_
+
+* Deben existir los textos de recomendación de caracteres.
+
+_When:_
+
+* En el meta title agregar el titlo de faker y agregar la frase 'meta data'.
+* En el meta description agregar el titlo de faker y agregar la frase 'meta data'.
+
+_Then:_
+
+* En el codigo fuente de la cabecera <head>, debe existir un tag meta con atributo property="og:title" y su content debe ser igual al generado por faker con la frase 'meta data'.
