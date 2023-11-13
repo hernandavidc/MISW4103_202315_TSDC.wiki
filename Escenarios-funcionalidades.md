@@ -1,5 +1,5 @@
 # 1 Creación de Post 
-_Pasos generales ( Given - beforeEach ):_
+_Pasos generales ( Given ):_
 * Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
 * Iniciar sesión en Ghost CMS.
 * Navegar a la sección de draft de posts.
@@ -80,7 +80,7 @@ _Then:_
 
 # 5 Creación de “Pages”
 
-_Pasos generales ( Given - beforeEach ):_
+_Pasos generales ( Given ):_
 * Iniciar sesión en Ghost CMS.
 * Navegar a la sección de draft de posts.
 
