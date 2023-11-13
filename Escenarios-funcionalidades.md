@@ -108,8 +108,38 @@ _Then:_
 
 * Verificar que el posts con el título generado todavía exista en la lista de posts, confirmando que la acción de eliminar fue abortada correctamente y  el posts no fue eliminado.
 
-# 4 Filtrar por Post 
+# 4 Filtrar por Post
+
+_Pasos generales ( Given ):_
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
+* Iniciar sesión en Ghost CMS.
+* Navegar a la sección de posts.
+
 ## 4.1 Entrar a la lista de post y aplicar los filtros disponibles 
+
+_When:_
+
+* Identificar el menú de los filtros
+
+_Then:_
+
+* Deberia tener 5 opciones de filtros
+
+_When:_
+
+* Filtra por autor
+
+_Then:_
+
+* Todos los items presentes deberian tener el autor por el cual se filtro
+
+_When:_
+
+* Filtra por type y busca los 'published'
+
+_Then:_
+
+* Todos los items presentes deberian tener el status como 'published'
 
 # 5 Creación de “Pages”
 
@@ -223,7 +253,37 @@ _Then:_
 * Verificar que la página con el título generado todavía exista en la lista de páginas, confirmando que la acción de eliminar fue abortada correctamente y la página no fue eliminada.
 
 # 8 Filtrar por “Pages” 
+
+_Pasos generales ( Given ):_
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
+* Iniciar sesión en Ghost CMS.
+* Navegar a la sección de posts.
+
 ## 8.1 Entrar a la lista de Pages y aplicar los filtros disponibles 
+
+_When:_
+
+* Identificar el menú de los filtros
+
+_Then:_
+
+* Deberia tener 5 opciones de filtros
+
+_When:_
+
+* Filtra por autor
+
+_Then:_
+
+* Todos los items presentes deberian tener el autor por el cual se filtro
+
+_When:_
+
+* Filtra por type y busca los 'published'
+
+_Then:_
+
+* Todos los items presentes deberian tener el status como 'published'
 
 # 9 Motor de Búsqueda
 ## 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
