@@ -1,42 +1,104 @@
 # 1 Creación de Post 
-- 1.1 Publicar un post vacio
-- 1.2 Publicar un post y ver la entrada desde la vista de usuario final
-- 1.3 Publicar un post programado y verlo en la lista de filtro
-- 1.4 Intentar publicar el post pero en el formulario de confirmación cancelar y no deberia crearse
-- 1.5 Redactar un post como usuario-Contributor, deberia poder escribirlo pero no publicarlo
+_Pasos generales (beforeEach):_
+* Iniciar sesión en Ghost CMS.
+* Navegar a la sección de draft de posts.
+
+## 1.1 Publicar un post vacio
+
+_When (Acción):_
+
+* Generar un título de post aleatorio con Faker
+* Escribirlo en el campo del título
+* Borrarlo el titulo (lo que significa que el post quedará vacío).
+
+_Then (Validación):_
+
+* Verificar que el botón de publicar ('.gh-publish-trigger') no existe, lo que implica que no se puede publicar un post vacío.
+
+## 1.2 Publicar un post y ver la entrada desde la vista de usuario final
+
+_When:_
+
+* Generar un post con título generado aleatoriamente.
+* Generar un post con contenido generado aleatoriamente.
+* Definir una URL personalizada para el post agregnado: '-blog-test'.
+* Hacer clic en publicar.
+* Completar el proceso de datos para la publicación, haciendo clic en el boton de 'continuar'.
+* Completar la confirmación de la publicación.
+* Hacer clic en el marcador del post para abrirlo en una nueva ventana (se elimina el atributo 'target' para manejarlo en la misma pestaña).
+
+_Then:_
+
+* Verificar que el título del post en la nueva ventana coincide con el título generado.
+* Verificar que la URL incluya el fragmento '-blog-test'.
+
+## 1.3 Publicar un post programado y verlo en la lista de filtro
+
+_When:_
+
+* Generar un post con título generado aleatoriamente.
+* Generar un post con contenido generado aleatoriamente.
+* Definir una URL personalizada para el post agregnado: '-blog-test'.
+* Hacer clic en publicar.
+* En el modal seleccionar que sera programado (Pondra por defecto que se publicara en 10 minutos).
+* Completar el proceso de datos para la publicación, haciendo clic en el boton de 'continuar'.
+* Completar la confirmación de la publicación.
+* Regresar a la lista de posts.
+
+_Then:_
+
+* Verificar que el primer post en la lista tenga el título generado.
+* Verificar que el estado del primer post en la lista sea 'Scheduled'.
+
+## 1.4 Intentar publicar el post pero en el formulario de confirmación cancelar y no deberia publicarse
+
+_When:_
+
+* Generar un post con título generado aleatoriamente.
+* Generar un post con contenido generado aleatoriamente.
+* Hacer clic en publicar.
+* Completar el proceso de datos para la publicación, haciendo clic en el boton de 'continuar'.
+* Regresar a la lista de posts.
+
+_Then:_
+
+* Verificar que el primer post en la lista tenga el título generado.
+* Verificar que el estado del primer post en la lista sea 'Draft'.
+
+## 1.5 Redactar un post como usuario-Contributor, deberia poder escribirlo pero no publicarlo
 
 # 2 Editar Posts
-- 2.1 Editar un post y ver el cambio en la vista de usuario final
-- 2.2 Editar un post, dejarlo vacio e intentar guardarlo
-- 2.3 Ingresar a editar un post, modificar algun campo pero no guardar, salir, volver a entrar y deberia estar la versión original
+## 2.1 Editar un post y ver el cambio en la vista de usuario final
+## 2.2 Editar un post, dejarlo vacio e intentar guardarlo
+## 2.3 Ingresar a editar un post, modificar algun campo pero no guardar, salir, volver a entrar y deberia estar la versión original
 
 # 3 Eliminar Posts
-- 3.1 Entrar a la lista de posts, entrar a un detalle y eliminar
-- 3.2 Entrar a la lista de posts, entrar a un detalle, eliminar y abortar la eliminación
+## 3.1 Entrar a la lista de posts, entrar a un detalle y eliminar
+## 3.2 Entrar a la lista de posts, entrar a un detalle, eliminar y abortar la eliminación
 
 # 4 Filtrar por Post 
-- 4.1 Entrar a la lista de post y aplicar los filtros disponibles 
+## 4.1 Entrar a la lista de post y aplicar los filtros disponibles 
 
 # 5 Creación de “Pages”
-- 5.1 Publicar una Page vacia
-- 5.2 Publicar una Page y ver la pagina desde la vista de usuario final
-- 5.3 Publicar una Page programada y verla en la lista de filtro
-- 5.4 Intentar publicar una Page pero en el formulario de confirmación cancelar y no deberia crearse
+## 5.1 Publicar una Page vacia
+## 5.2 Publicar una Page y ver la pagina desde la vista de usuario final
+## 5.3 Publicar una Page programada y verla en la lista de filtro
+## 5.4 Intentar publicar una Page pero en el formulario de confirmación cancelar y no deberia crearse
 
 # 6 Editar “Pages” 
-- 6.1 Editar una Page y ver el cambio en la vista de usuario final
-- 6.2 Editar una Page, dejarlo vacio e intentar guardarlo
-- 6.3 Ingresar a editar una Page, modificar algun campo pero no guardar, salir, volver a entrar y deberia estar la versión original
+## 6.1 Editar una Page y ver el cambio en la vista de usuario final
+## 6.2 Editar una Page, dejarlo vacio e intentar guardarlo
+## 6.3 Ingresar a editar una Page, modificar algun campo pero no guardar, salir, volver a entrar y deberia estar la versión original
 
 # 7 Eliminar “Pages”
-- 7.1 Entrar a la lista de paginas, entrar a un detalle y eliminar
-- 7.2 Entrar a la lista de posts, entrar a un detalle, eliminar y abortar la eliminación
+## 7.1 Entrar a la lista de paginas, entrar a un detalle y eliminar
+## 7.2 Entrar a la lista de posts, entrar a un detalle, eliminar y abortar la eliminación
 
 # 8 Filtrar por “Pages” 
-- 8.1 Entrar a la lista de Pages y aplicar los filtros disponibles 
+## 8.1 Entrar a la lista de Pages y aplicar los filtros disponibles 
 
 # 9 Motor de Búsqueda
-- 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
+## 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
 
 # Hallazgos funcionalidades
 
