@@ -3,6 +3,7 @@ Pro
 * Capacidad para realizar pruebas de extremo a extremo de manera completa.
 * Manejo de pruebas en paralelo sin dificultad.
 * Compatible con varios navegadores.
+
 Contra
 * Requiere versiones especificas y programas adicionales para que se pueda ejecutar, lo que dificulta la configuracion del entorno inicial de pruebas. 
 * Falta de recursos y soporte disponibles en línea.
@@ -15,5 +16,6 @@ Pro
 * Capacidad para  realizar simulaciones de interacciones del usuario, pruebas en tiempo real y de inspeccionar el estado de la aplicación durante la ejecución de la prueba.
 * Compatible con varios navegadores.
 * Variedad de recursos y soporte disponibles en línea.
+
 Contra
 * Limitaciones en cuanto a la ejecución de pruebas en paralelo.
