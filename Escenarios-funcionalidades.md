@@ -111,10 +111,40 @@ _When:_
 _Then:_
 
 * Verificar que el título del post en la nueva ventana coincide con el título generado.
-* Verificar que la URL incluya el fragmento '-blog-test'.
+* Verificar que la URL incluya el fragmento '-page-test'.
 
 ## 5.3 Publicar una Page programada y verla en la lista de filtro
+
+_When:_
+
+* Generar una pagina con título generado aleatoriamente.
+* Generar una pagina con contenido generado aleatoriamente.
+* Definir una URL personalizada para la pagina agregnado: '-page-test'.
+* Hacer clic en publicar.
+* En el modal seleccionar que sera programado (Pondra por defecto que se publicara en 10 minutos).
+* Completar el proceso de datos para la publicación, haciendo clic en el boton de 'continuar'.
+* Completar la confirmación de la publicación.
+* Regresar a la lista de paginas.
+
+_Then:_
+
+* Verificar que la primer pagina en la lista tenga el título generado.
+* Verificar que la primer pagina en la lista sea 'Scheduled'.
+
 ## 5.4 Intentar publicar una Page pero en el formulario de confirmación cancelar y no deberia crearse
+
+_When:_
+
+* Generar una pagina con título generado aleatoriamente.
+* Generar una pagina post con contenido generado aleatoriamente.
+* Hacer clic en publicar.
+* Completar el proceso de datos para la publicación, haciendo clic en el boton de 'continuar'.
+* Regresar a la lista de paginas.
+
+_Then:_
+
+* Verificar que la primer pagina en la lista tenga el título generado.
+* Verificar que el estado del la primer pagina en la lista sea 'Draft'.
 
 # 6 Editar “Pages” 
 ## 6.1 Editar una Page y ver el cambio en la vista de usuario final
