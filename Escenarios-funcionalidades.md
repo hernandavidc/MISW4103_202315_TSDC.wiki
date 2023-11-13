@@ -72,8 +72,41 @@ _Then:_
 ## 2.3 Ingresar a editar un post, modificar algun campo pero no guardar, salir, volver a entrar y deberia estar la versión original
 
 # 3 Eliminar Posts
+
+_Pasos generales ( Given ):_
+
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
+* Iniciar sesión en Ghost CMS.
+* Navegar a la sección de Posts.
+
 ## 3.1 Entrar a la lista de posts, entrar a un detalle y eliminar
+
+_When:_
+
+* Generar un título aleatorio para el posts usando Faker y lo escribe en el campo de título.
+* Generar un contenido aleatorio para el posts.
+* Abre el menú de configuración de el posts.
+* Selecciona la opción para eliminar el posts.
+* Confirma la eliminación de el posts.
+
+_Then:_
+
+* Verificar que el posts con el título generado no exista más en la lista de posts, asegurándose de que se haya eliminado correctamente.
+
 ## 3.2 Entrar a la lista de posts, entrar a un detalle, eliminar y abortar la eliminación
+
+_When:_
+
+* Generar un título aleatorio para el posts usando Faker y lo escribe en el campo de título.
+* Generar un contenido aleatorio para el posts.
+* Abre el menú de configuración de el posts.
+* Selecciona la opción para eliminar el posts.
+* En el diálogo de confirmación, selecciona "Cancelar" para abortar la eliminación de el posts.
+* Regresa a la lista principal de el posts.
+
+_Then:_
+
+* Verificar que el posts con el título generado todavía exista en la lista de posts, confirmando que la acción de eliminar fue abortada correctamente y  el posts no fue eliminado.
 
 # 4 Filtrar por Post 
 ## 4.1 Entrar a la lista de post y aplicar los filtros disponibles 
