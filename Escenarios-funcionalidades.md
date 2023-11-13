@@ -1,5 +1,6 @@
 # 1 Creación de Post 
-_Pasos generales (beforeEach):_
+_Pasos generales ( Given - beforeEach ):_
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
 * Iniciar sesión en Ghost CMS.
 * Navegar a la sección de draft de posts.
 
@@ -65,8 +66,6 @@ _Then:_
 * Verificar que el primer post en la lista tenga el título generado.
 * Verificar que el estado del primer post en la lista sea 'Draft'.
 
-## 1.5 Redactar un post como usuario-Contributor, deberia poder escribirlo pero no publicarlo
-
 # 2 Editar Posts
 ## 2.1 Editar un post y ver el cambio en la vista de usuario final
 ## 2.2 Editar un post, dejarlo vacio e intentar guardarlo
@@ -80,8 +79,40 @@ _Then:_
 ## 4.1 Entrar a la lista de post y aplicar los filtros disponibles 
 
 # 5 Creación de “Pages”
+
+_Pasos generales ( Given - beforeEach ):_
+* Iniciar sesión en Ghost CMS.
+* Navegar a la sección de draft de posts.
+
 ## 5.1 Publicar una Page vacia
+
+_When (Acción):_
+
+* Generar un título de pagina aleatorio con Faker
+* Escribirlo en el campo del título
+* Borrarlo el titulo (lo que significa que la pagina quedará vacía).
+
+_Then (Validación):_
+
+* Verificar que el botón de publicar ('.gh-publish-trigger') no existe, lo que implica que no se puede publicar una pagina vacía.
+
 ## 5.2 Publicar una Page y ver la pagina desde la vista de usuario final
+
+_When:_
+
+* Generar una pagina con título generado aleatoriamente.
+* Generar una pagina con contenido generado aleatoriamente.
+* Definir una URL personalizada para el post agregnado: '-page-test'.
+* Hacer clic en publicar.
+* Completar el proceso de datos para la publicación, haciendo clic en el boton de 'continuar'.
+* Completar la confirmación de la publicación.
+* Hacer clic en el marcador de la pagina para abrirla en una nueva ventana (se elimina el atributo 'target' para manejarlo en la misma pestaña).
+
+_Then:_
+
+* Verificar que el título del post en la nueva ventana coincide con el título generado.
+* Verificar que la URL incluya el fragmento '-blog-test'.
+
 ## 5.3 Publicar una Page programada y verla en la lista de filtro
 ## 5.4 Intentar publicar una Page pero en el formulario de confirmación cancelar y no deberia crearse
 
