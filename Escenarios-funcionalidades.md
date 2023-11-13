@@ -81,8 +81,9 @@ _Then:_
 # 5 Creación de “Pages”
 
 _Pasos generales ( Given ):_
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
 * Iniciar sesión en Ghost CMS.
-* Navegar a la sección de draft de pages.
+* Navegar a la sección de posts.
 
 ## 5.1 Publicar una Page vacia
 
@@ -152,8 +153,41 @@ _Then:_
 ## 6.3 Ingresar a editar una Page, modificar algun campo pero no guardar, salir, volver a entrar y deberia estar la versión original
 
 # 7 Eliminar “Pages”
+
+_Pasos generales ( Given ):_
+
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
+* Iniciar sesión en Ghost CMS.
+* Navegar a la sección de Pages.
+
 ## 7.1 Entrar a la lista de paginas, entrar a un detalle y eliminar
+
+_When:_
+
+* Generar un título aleatorio para la página usando Faker y lo escribe en el campo de título.
+* Generar un contenido aleatorio para la página.
+* Abre el menú de configuración de la página.
+* Selecciona la opción para eliminar la página.
+* Confirma la eliminación de la página.
+
+_Then:_
+
+* Verificar que la página con el título generado no exista más en la lista de páginas, asegurándose de que se haya eliminado correctamente.
+
 ## 7.2 Entrar a la lista de posts, entrar a un detalle, eliminar y abortar la eliminación
+
+_When:_
+
+* Generar un título aleatorio para la página usando Faker y lo escribe en el campo de título.
+* Generar un contenido aleatorio para la página.
+* Abre el menú de configuración de la página.
+* Selecciona la opción para eliminar la página.
+* En el diálogo de confirmación, selecciona "Cancelar" para abortar la eliminación de la página.
+* Regresa a la lista principal de páginas.
+
+_Then:_
+
+* Verificar que la página con el título generado todavía exista en la lista de páginas, confirmando que la acción de eliminar fue abortada correctamente y la página no fue eliminada.
 
 # 8 Filtrar por “Pages” 
 ## 8.1 Entrar a la lista de Pages y aplicar los filtros disponibles 
