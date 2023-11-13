@@ -2,7 +2,7 @@
 _Pasos generales ( Given ):_
 * Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
 * Iniciar sesión en Ghost CMS.
-* Navegar a la sección de draft de posts.
+* Navegar a la sección de posts.
 
 ## 1.1 Publicar un post vacio
 
