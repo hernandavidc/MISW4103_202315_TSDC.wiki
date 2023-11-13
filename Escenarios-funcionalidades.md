@@ -82,7 +82,7 @@ _Then:_
 
 _Pasos generales ( Given ):_
 * Iniciar sesión en Ghost CMS.
-* Navegar a la sección de draft de posts.
+* Navegar a la sección de draft de pages.
 
 ## 5.1 Publicar una Page vacia
 
