@@ -14,7 +14,7 @@
 - 3.1 Entrar a la lista de posts, entrar a un detalle y eliminar
 - 3.2 Entrar a la lista de posts, entrar a un detalle, eliminar y abortar la eliminación
 
-# 4Filtrar por Post 
+# 4 Filtrar por Post 
 - 4.1 Entrar a la lista de post y aplicar los filtros disponibles 
 
 # 5 Creación de “Pages”
