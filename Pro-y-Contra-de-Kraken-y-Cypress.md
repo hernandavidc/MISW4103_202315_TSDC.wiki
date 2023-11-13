@@ -6,7 +6,7 @@ Pro
 
 Contra
 * Requiere versiones especificas y programas adicionales para que se pueda ejecutar, lo que dificulta la configuracion del entorno inicial de pruebas. 
-* Falta de recursos y soporte disponibles en línea.
+* Falta de documentación y soporte disponible.
 * El codigo de las pruebas debe ser especifico en cada escenario, lo que genera que la realizacion de pruebas sea larga y compleja.
 
 # 2 Cypress
