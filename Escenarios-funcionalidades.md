@@ -67,9 +67,44 @@ _Then:_
 * Verificar que el estado del primer post en la lista sea 'Draft'.
 
 # 2 Editar Posts
+_Pasos generales ( Given ):_
+* Diligenciar formulario de inicio de sesión en Ghost CMS con variables de entorno.
+* Iniciar sesión en Ghost CMS con usuario y contraseña correctos.
+* Navegar a la sección de posts.
+* Crear un post con título y descripción
+* Volver al listado de posts
+
 ## 2.1 Editar un post y ver el cambio en la vista de usuario final
+_When:_
+* Seleccionar el primer post del listado de posts
+* Editar título de post
+* Guardar el post
+* Volver al listado de post
+
+_Then:_
+* Verificar que el post que se selecciono, tenga el título cambiado según el ingresado.
+
 ## 2.2 Editar un post, dejarlo vacio e intentar guardarlo
-## 2.3 Ingresar a editar un post, modificar algun campo pero no guardar, salir, volver a entrar y deberia estar la versión original
+_When:_
+* Seleccionar el primer post del listado de posts
+* Modificar el título del post para que esté vacío
+* Guardar el post
+* Volver a la página donde se encuentra el listado de posts
+
+_Then:_
+* Verificar que el título del post editado no esté vacío
+
+
+## 2.3 Ingresar a editar un post, modificar algún campo pero no guardar, salir, volver a entrar y deberia estar la versión original
+_When:_
+* Seleccionar el primer post del listado de posts
+* Modificar el título del post seleccionado
+* No guardar el post con el título ingresado
+* Volver al listado de posts
+
+_Then:_
+* Verificar que el post seleccionado para editar no debe tener el nuevo título debido a que no se oprimió el botón actualizar.
+
 
 # 3 Eliminar Posts
 
