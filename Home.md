@@ -2,6 +2,13 @@ Pruebas automatizadas de software
 Universidad de los Andes
 E23
 
+## Participantes
+
+- Hernan David Alvarez Caballero - hd.alvarez@uniandes.edu.co
+- David Pareja Arango - d.pareja@uniandes.edu.co
+- Lucia Colorado - m.colorado@uniandes.edu.co
+- Alejandro Colorado - c.colorado@uniandes.edu.co
+
 # Semana 5
 [Escenarios de las funcionalidades](escenarios-funcionalidades)
 
@@ -10,3 +17,5 @@ E23
 [Pros y Contras de Kraken y Cypress](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Pro-y-Contra-de-Kraken-y-Cypress)
 
 [Pros y Contras de Backstop y Resembly](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Pro-y-Contra-de-Backstop-y-Resembly)
+
+# Semana 6
