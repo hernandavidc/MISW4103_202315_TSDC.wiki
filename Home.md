@@ -9,14 +9,14 @@ E23
 - Lucia Colorado - m.colorado@uniandes.edu.co
 - Alejandro Colorado - c.colorado@uniandes.edu.co
 
+# Semana 6
+[Funcionalidades de GHOST](Funcionalidades-de-ghost-semana-6)
+
+[Pros y Contras de Backstop y Resemble](Pro-y-Contra-de-Backstop-y-Resemble)
+
 # Semana 5
 [Escenarios de las funcionalidades](escenarios-funcionalidades)
 
 [Hallazgos funcionalidades](hallazgos-funcionalidades)
 
 [Pros y Contras de Kraken y Cypress](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Pro-y-Contra-de-Kraken-y-Cypress)
-
-# Semana 6
-[Funcionalidades de GHOST](Funcionalidades-de-ghost-semana-6)
-
-[Pros y Contras de Backstop y Resemble](Pro-y-Contra-de-Backstop-y-Resemble)
