@@ -1,7 +1,5 @@
-Pruebas automatizadas de software
-
-Universidad de los Andes
-
+Pruebas automatizadas de software <br>
+Universidad de los Andes <br>
 E23
 
 ## Participantes
