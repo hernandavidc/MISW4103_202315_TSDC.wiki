@@ -4,8 +4,8 @@ E23
 
 ## Participantes
 
-- Hernan David Alvarez Caballero - hd.alvarez@uniandes.edu.co
 - David Pareja Arango - d.pareja@uniandes.edu.co
+- Hernan David Alvarez Caballero - hd.alvarez@uniandes.edu.co
 - Lucia Colorado - m.colorado@uniandes.edu.co
 - Alejandro Colorado - c.colorado@uniandes.edu.co
 
