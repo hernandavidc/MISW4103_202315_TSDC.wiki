@@ -19,4 +19,4 @@ E23
 # Semana 6
 [Funcionalidades de GHOST](Funcionalidades-de-ghost-semana-6)
 
-[Pros y Contras de Backstop y Resembly](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Pro-y-Contra-de-Backstop-y-Resembly)
+[Pros y Contras de Backstop y Resemble](Pro-y-Contra-de-Backstop-y-Resemble)
