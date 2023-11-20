@@ -6,7 +6,7 @@ Pro
 Contra
 * Al ser una herramienta mas generalizada, su configuración y construccion es mas complejo.
 
-# 2 Resembly
+# 2 Resemble
 Pro
 * Es una herramienta sencilla, que sirve unicamente para la comparación de imagenes.
 
