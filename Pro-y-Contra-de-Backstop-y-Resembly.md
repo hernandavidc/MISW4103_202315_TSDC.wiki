@@ -8,7 +8,7 @@ Contra
 
 # 2 Resembly
 Pro
-* Es una herramienta sencilla, que sirve unicamente para la comparación de manera sencilla las imagenes.
+* Es una herramienta sencilla, que sirve unicamente para la comparación de imagenes.
 
 Contra
 * No genera reporte de manera automatica.
