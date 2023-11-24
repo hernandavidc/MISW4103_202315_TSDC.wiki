@@ -9,6 +9,9 @@ E23
 - Lucia Colorado - m.colorado@uniandes.edu.co
 - Alejandro Colorado - c.colorado@uniandes.edu.co
 
+# Semana 7
+[Escenarios y estrategias Cypress 60](Escenarios-estrategias-cypress)
+
 # Semana 6
 [Funcionalidades de GHOST](Funcionalidades-de-ghost-semana-6)
 
