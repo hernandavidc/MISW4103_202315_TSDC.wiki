@@ -1,0 +1,32 @@
+### Estrategias generación aleatoria de datos con Faker:
+Los escenarios probados para generación de datos aleatorios son:
+
+* 1.1 Publicar un post vacio
+* 1.2 Publicar un post y ver la entrada desde la vista de usuario final
+* 1.3 Publicar un post programado y verlo en la lista de filtro
+* 1.4 Intentar publicar el post pero en el formulario de publicar cancelar
+
+* 2.1 Editar un post y ver el cambio en la vista de usuario final
+* 2.2 Editar un post, dejarlo vacío e intentar guardarlo
+* 2.3 Ingresar a editar un post, modificar algún campo pero no guardar
+
+* 3.1 Eliminar un post
+* 3.2 Abortar eliminación de un post
+
+* 5.1 Publicar una página vacía
+* 5.2 Publicar una página y ver la entrada desde la vista de usuario final
+* 5.3 Publicar una pagina programada y verla en la lista de filtro
+* 5.4 Intentar publicar una pagina pero en el formulario de publicar cancelar
+
+* 6.1 Editar un pages y ver el cambio en la vista de usuario final
+* 6.2 Editar un pagina, dejarlo vacío e intentar guardarlo
+* 6.3 Ingresar a editar un pagina, modificar algún campo pero no guardar
+
+* 7.1 Eliminar una página
+* 7.2 Abortar eliminación de una página
+
+* 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
+
+### Estrategias pool de datos a-priori
+
+### Estrategias pool de datos pseudo-aleatorio
