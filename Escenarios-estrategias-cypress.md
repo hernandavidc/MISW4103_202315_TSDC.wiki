@@ -47,3 +47,5 @@ Los escenarios probados para generación de datos aleatorios son:
 * 9.7 Se requiere crear un post con especificaciones SEO, donde la descripción de la meta data de google aplica para twitter
 * 9.8 Se requiere crear un post con especificaciones SEO, donde titulo de la meta data de google aplica para facebook
 * 9.9 Se requiere crear un post con especificaciones SEO, donde la descripción de la meta data de google aplica para twitter
+* 9.10 Se requiere crear un post con especificaciones SEO, donde el titulo del post sea utilizado por defecto
+* 9.11 Se requiere crear un post con especificaciones SEO, donde la descripción del post sea utilizado por defecto
