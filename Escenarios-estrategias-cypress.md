@@ -37,6 +37,8 @@ Los escenarios probados para generación de datos aleatorios son:
 * 2.9 Ingresar a editar un post, modificar el campo de hora con formato inválido
 * 2.10 Ingresar a editar un post, modificar el campo de hora dejándolo vacío
 * 2.11 Ingresar a editar un post, modificar el campo de hora con un formato válido
+* 2.12 Ingresar a editar un post, modificar el campo excerpt con un longitud superior a 300
+* 2.13 Ingresar a editar un post, modificar el campo excerpt con un longitud inferior a 300 caracteres
 
 ### Estrategias pool de datos pseudo-aleatorio
 
