@@ -29,4 +29,11 @@ Los escenarios probados para generación de datos aleatorios son:
 
 ### Estrategias pool de datos a-priori
 
+* 0.1 Login con user incorrecto
+* 0.2 Login con campos vacíos
+* 0.3 Login con contraseña incorrecta
+* 0.4 Login exitoso
+
 ### Estrategias pool de datos pseudo-aleatorio
+
+* 9.2 Se requiere crear un post con especificaciones SEO de metadata para Google errónea con mockaroo
