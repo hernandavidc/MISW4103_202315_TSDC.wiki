@@ -26,6 +26,7 @@ Los escenarios probados para generación de datos aleatorios son:
 * 7.2 Abortar eliminación de una página
 
 * 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
+* 10.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
 
 ### Estrategias pool de datos a-priori
 
@@ -49,3 +50,13 @@ Los escenarios probados para generación de datos aleatorios son:
 * 9.9 Se requiere crear un post con especificaciones SEO, donde la descripción de la meta data de google aplica para twitter
 * 9.10 Se requiere crear un post con especificaciones SEO, donde el titulo del post sea utilizado por defecto
 * 9.11 Se requiere crear un post con especificaciones SEO, donde la descripción del post sea utilizado por defecto
+* 10.2 Se requiere crear un page con especificaciones SEO de metadata para Google con extensión de titulo mayor al recomendado con mockaroo
+* 10.3 Se requiere crear un page con especificaciones SEO de metadata para Google con extensión de descripción mayor al recomendado con mockaroo
+* 10.4 Se requiere crear un page con especificaciones SEO de metada para Twitter ( X )
+* 10.5 Se requiere crear un page con especificaciones SEO de metada para Facebook
+* 10.6 Se requiere crear un page con especificaciones SEO, donde titulo de la meta data de google aplica para twitter
+* 10.7 Se requiere crear un page con especificaciones SEO, donde la descripción de la meta data de google aplica para twitter
+* 10.8 Se requiere crear un page con especificaciones SEO, donde titulo de la meta data de google aplica para facebook
+* 10.9 Se requiere crear un page con especificaciones SEO, donde la descripción de la meta data de google aplica para twitter
+* 10.10 Se requiere crear un page con especificaciones SEO, donde el titulo del post sea utilizado por defecto
+* 10.11 Se requiere crear un page con especificaciones SEO, donde la descripción del post sea utilizado por defecto
