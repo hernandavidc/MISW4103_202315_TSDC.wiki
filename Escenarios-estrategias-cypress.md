@@ -8,7 +8,7 @@ Los escenarios probados para generación de datos aleatorios son:
 
 * 2.1 Editar un post y ver el cambio en la vista de usuario final
 * 2.2 Editar un post, dejarlo vacío e intentar guardarlo
-* 2.3 Ingresar a editar un post, modificar algún campo pero no guardar
+* 2.3 Ingresar a editar un post, modificar algún campo pero no guardar (campo título)
 
 * 3.1 Eliminar un post
 * 3.2 Abortar eliminación de un post
@@ -33,6 +33,9 @@ Los escenarios probados para generación de datos aleatorios son:
 * 0.2 Login con campos vacíos
 * 0.3 Login con contraseña incorrecta
 * 0.4 Login exitoso
+
+* 2.4 Ingresar a editar un post, modificar el campo post URL con un formato inválido y validar que corrija el formato
+* 2.5 Ingresar a editar un post, modificar el campo post URL con un formato válido y validar que se mantenga el formato
 
 ### Estrategias pool de datos pseudo-aleatorio
 
