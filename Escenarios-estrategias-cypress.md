@@ -36,4 +36,7 @@ Los escenarios probados para generación de datos aleatorios son:
 
 ### Estrategias pool de datos pseudo-aleatorio
 
-* 9.2 Se requiere crear un post con especificaciones SEO de metadata para Google errónea con mockaroo
+* 9.2 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de titulo mayor al recomendado con mockaroo
+* 9.3 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de descripción mayor al recomendado con mockaroo
+* 9.4 Se requiere crear un post con especificaciones SEO de metada para Twitter ( X )
+* 9.5 Se requiere crear un post con especificaciones SEO de metada para Facebook
