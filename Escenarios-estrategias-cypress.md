@@ -31,6 +31,9 @@ Los escenarios probados para generación de datos aleatorios son:
 
 * 2.4 Ingresar a editar un post, modificar el campo post URL con un formato inválido y validar que corrija el formato
 * 2.5 Ingresar a editar un post, modificar el campo post URL con un formato válido y validar que se mantenga el formato
+* 2.6 Ingresar a editar un post, modificar el campo publish date con una fecha inválida
+* 2.7 Ingresar a editar un post, modificar el campo publish date con una fecha con formato inválido
+* 2.8 Ingresar a editar un post, modificar el campo publish date para ponerlo vacío
 
 ### Estrategias pool de datos pseudo-aleatorio
 
