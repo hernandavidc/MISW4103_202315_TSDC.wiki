@@ -43,3 +43,7 @@ Los escenarios probados para generación de datos aleatorios son:
 * 9.3 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de descripción mayor al recomendado con mockaroo
 * 9.4 Se requiere crear un post con especificaciones SEO de metada para Twitter ( X )
 * 9.5 Se requiere crear un post con especificaciones SEO de metada para Facebook
+* 9.6 Se requiere crear un post con especificaciones SEO, donde titulo de la meta data de google aplica para twitter
+* 9.7 Se requiere crear un post con especificaciones SEO, donde la descripción de la meta data de google aplica para twitter
+* 9.8 Se requiere crear un post con especificaciones SEO, donde titulo de la meta data de google aplica para facebook
+* 9.9 Se requiere crear un post con especificaciones SEO, donde la descripción de la meta data de google aplica para twitter
