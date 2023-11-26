@@ -1,4 +1,4 @@
-### Estrategias generación aleatoria de datos con Faker:
+### Estrategias generación aleatoria de datos con Faker (20 escenarios):
 Los escenarios probados para generación de datos aleatorios son:
 
 * 1.1 Publicar un post vacio
@@ -22,7 +22,7 @@ Los escenarios probados para generación de datos aleatorios son:
 * 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
 * 10.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
 
-### Estrategias pool de datos a-priori
+### Estrategias pool de datos a-priori (20 escenarios)
 
 * 0.1 Login con user incorrecto
 * 0.2 Login con campos vacíos
@@ -42,7 +42,7 @@ Los escenarios probados para generación de datos aleatorios son:
 * 2.14 Ingresar a editar un post, modificar el campo tag con una longitud superior a 190 caracteres
 * 2.15 Ingresar a editar un post, modificar el campo tag con una longitud inferior a 190 caracteres
 
-### Estrategias pool de datos pseudo-aleatorio (Mockaroo)
+### Estrategias pool de datos pseudo-aleatorio (Mockaroo 20 escenarios)
 
 * 9.2 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de titulo mayor al recomendado con mockaroo
 * 9.3 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de descripción mayor al recomendado con mockaroo
