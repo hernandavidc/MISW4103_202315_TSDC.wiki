@@ -41,6 +41,14 @@ Los escenarios probados para generación de datos aleatorios son:
 * 2.13 Ingresar a editar un post, modificar el campo excerpt con un longitud inferior a 300 caracteres
 * 2.14 Ingresar a editar un post, modificar el campo tag con una longitud superior a 190 caracteres
 * 2.15 Ingresar a editar un post, modificar el campo tag con una longitud inferior a 190 caracteres
+* 6.4 Ingresar a editar una página, modificar el campo publish date con una fecha inválida
+* 6.5 Ingresar a editar una página, modificar el campo publish date con una fecha con formato inválido
+* 6.6 Ingresar a editar una página, modificar el campo publish date para ponerlo vacío
+* 6.7 Ingresar a editar una página, modificar el campo de hora con formato inválido
+* 6.8 Ingresar a editar una página, modificar el campo de hora dejándolo vacío
+* 6.9 Ingresar a editar una página, modificar el campo de hora con un formato válido
+* 6.10 Ingresar a editar una página, modificar el campo excerpt con un longitud superior a 300
+* 6.11 Ingresar a editar una página, modificar el campo excerpt con un longitud inferior a 300 caracteres
 
 ### Estrategias pool de datos pseudo-aleatorio (Mockaroo 20 escenarios)
 
