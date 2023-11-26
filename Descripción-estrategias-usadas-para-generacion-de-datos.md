@@ -1,0 +1,1 @@
+# Descripción estrategias usadas para pruebas con KRAKEN
