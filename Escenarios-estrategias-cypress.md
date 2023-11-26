@@ -22,7 +22,7 @@ Los escenarios probados para generación de datos aleatorios son:
 * 9.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
 * 10.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
 
-### Estrategias pool de datos a-priori (20 escenarios)
+### Estrategias pool de datos a-priori (24 escenarios)
 
 * 0.1 Login con user incorrecto
 * 0.2 Login con campos vacíos
