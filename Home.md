@@ -10,8 +10,6 @@ E23
 - Alejandro Colorado - c.colorado@uniandes.edu.co
 
 # Semana 7
-[Descripción de estrategias de pruebas](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Descripci%C3%B3n-estrategias-usadas-para-generacion-de-datos)
-
 [Escenarios y estrategias Cypress 60](Escenarios-estrategias-cypress)
 
 [Escenarios y estrategias Kraken 60](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-y-estrategias-Kraken-60)
