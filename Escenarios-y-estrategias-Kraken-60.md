@@ -36,5 +36,5 @@
 * Editar tag con descripción mayo a 500 caracteres
 
 ## Descripción de estrategias usadas
-# Pool de datos a-priori:
+### Pool de datos a-priori:
 
