@@ -1,5 +1,5 @@
 ### Estrategias generación aleatoria de datos con Faker (20 escenarios):
-Los escenarios probados para generación de datos aleatorios son:
+Se ha implementado una estrategia para la generación de datos aleatorios mediante el uso de la biblioteca Faker. Esta técnica se ha aplicado en diversos escenarios de prueba, detallados en los ítems subsiguientes. Específicamente, Faker se emplea con frecuencia para la creación de títulos y contenidos dinámicos, utilizando métodos como `lorem.sentence()` y `lorem.paragraphs(#)`.
 
 * 1.1 Publicar un post vacio
 * 1.2 Publicar un post y ver la entrada desde la vista de usuario final
@@ -23,6 +23,7 @@ Los escenarios probados para generación de datos aleatorios son:
 * 10.1 Se requiere crear un post con especificaciones SEO, se publica y desde la vista de usuario final debe tener la meta data
 
 ### Estrategias pool de datos a-priori (24 escenarios)
+Para la estrategia de pool de datos a-priori, se implementó a través de dos enfoques distintos. Por un lado, se ha configurado un conjunto de variables de entorno esenciales, que incluyen `admin_url`, `admin_email`, `admin_password`, `contributor_email` y `contributor_password`. Estas variables son fundamentales para el acceso y la gestión de diferentes roles de usuario en el sistema. Por otro lado, se ha establecido un archivo de datos en la carpeta fixtures del proyecto. Este archivo, denominado data-pool-strategy.json, contiene una serie de datos predefinidos, como invalidUser, y metadatos exitosos para diferentes plataformas (metadataGoogleSuccessful, metadataTwitterSuccessful, metadataFacebookSuccessful). Esta combinación de variables de entorno y datos de prueba estructurados en un archivo de fixtures, permite una gestión eficaz y una implementación detallada de casos de prueba, mejorando significativamente la cobertura y la precisión de las pruebas automatizadas en diversos escenarios de uso.
 
 * 0.1 Login con user incorrecto
 * 0.2 Login con campos vacíos
@@ -51,6 +52,7 @@ Los escenarios probados para generación de datos aleatorios son:
 * 6.11 Ingresar a editar una página, modificar el campo excerpt con un longitud inferior a 300 caracteres
 
 ### Estrategias pool de datos pseudo-aleatorio (Mockaroo 20 escenarios)
+Se ha desarrollado una estrategia de pool de datos pseudo-aleatorios, centrada en la utilización de servicios externos para la generación de datos. Esta estrategia implica la definición de variables de entorno que contienen URLs apuntando a APIs específicas de Mockaroo, las cuales están configuradas para generar datos según esquemas predefinidos para posts y páginas. En la fase de inicialización de cada prueba (beforeEach), se realiza una solicitud a estas APIs para obtener datos aleatorios, acordes a los esquemas establecidos. Los datos obtenidos son posteriormente almacenados y utilizados dentro de los escenarios de prueba, principalmente para completar formularios y simular interacciones de usuario con datos realistas. Esta metodología asegura una diversificación en los conjuntos de datos utilizados en las pruebas, potenciando la robustez y la eficacia de los procesos de validación automatizados.
 
 * 9.2 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de titulo mayor al recomendado con mockaroo
 * 9.3 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de descripción mayor al recomendado con mockaroo
