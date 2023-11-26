@@ -1,19 +1,35 @@
 ### Estrategias pool de datos a-priori (30 escenarios)
 
-* 0.1 Login con user incorrecto
-* 0.2 Login con campos vacíos
-* 0.3 Login con contraseña incorrecta
-* 0.4 Login exitoso
+1. 	Miembros
+a.	Crear Member con nombre y email formato correcto 
+b.	Crear Member con nombre en formato incorrecto y email en formato correcto 
+c.	Crear Member con nombre en formato correcto y email en formato incorrecto 
+d.	Crear Member con nombre y email en formato incorrecto 
+e.	Crear Member con los campos vacíos
+f.	Crear Member con nombre vacio y email en formato correcto 
+g.	Crear Member con nombre en formato correcto y email vacio 
+h.	Crear Member con una nota mayor a 500 caracteres 
+i.	Editar Member con nombre y email en formato correcto
+j.	Editar Member con nombre en formato incorrecto y email en formato correcto
+k.	Editar Member con nombre en formato correcto y email en formato incorrecto
+l.	Editar Member con nombre y email en formato incorrecto
+m.	Editar Member con los campos vacíos
+n.	Editar Member con una nota mayor a 500 caracteres
+2.	Tags
+a.	Crear tag con todos los campos vacios
+b.	Crear tag con nombre vacio y descripción en formato correcto
+c.	Crear tag con nombre en formato correcto y descripción vacio
+d.	Crear tag con nombre y color en formato correcto
+e.	Crear tag con nombre en formato correcto y color en formato incorrecto
+f.	Crear tag con nombre e imagen en formato correcto
+g.	Crear tag con nombre en formato correcto e imagen en formato incorrecto
+h.	Crear tag con descripción mayo a 500 caracteres
+i.	Editar tag con todos los campos vacios
+j.	Editar tag con nombre vacio y descripción en formato correcto
+k.	Editar tag con nombre en formato correcto y descripción vacio
+l.	Editar tag con nombre y color en formato correcto
+m.	Editar tag con nombre en formato correcto y color en formato incorrecto
+n.	Editar tag con nombre e imagen en formato correcto
+o.	Editar tag con nombre en formato correcto e imagen en formato incorrecto
+p.	Editar tag con descripción mayo a 500 caracteres
 
-* 2.4 Ingresar a editar un post, modificar el campo post URL con un formato inválido y validar que corrija el formato
-* 2.5 Ingresar a editar un post, modificar el campo post URL con un formato válido y validar que se mantenga el formato
-* 2.6 Ingresar a editar un post, modificar el campo publish date con una fecha inválida
-* 2.7 Ingresar a editar un post, modificar el campo publish date con una fecha con formato inválido
-* 2.8 Ingresar a editar un post, modificar el campo publish date para ponerlo vacío
-* 2.9 Ingresar a editar un post, modificar el campo de hora con formato inválido
-* 2.10 Ingresar a editar un post, modificar el campo de hora dejándolo vacío
-* 2.11 Ingresar a editar un post, modificar el campo de hora con un formato válido
-* 2.12 Ingresar a editar un post, modificar el campo excerpt con un longitud superior a 300
-* 2.13 Ingresar a editar un post, modificar el campo excerpt con un longitud inferior a 300 caracteres
-* 2.14 Ingresar a editar un post, modificar el campo tag con una longitud superior a 190 caracteres
-* 2.15 Ingresar a editar un post, modificar el campo tag con una longitud inferior a 190 caracteres
