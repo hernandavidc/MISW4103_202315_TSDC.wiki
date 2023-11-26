@@ -33,3 +33,6 @@
 * Editar tag con nombre en formato correcto e imagen en formato incorrecto
 * Editar tag con descripción mayo a 500 caracteres
 
+### Descripción de estrategias usadas
+# Pool de datos a-priori:
+
