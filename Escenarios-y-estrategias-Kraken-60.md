@@ -1,3 +1,5 @@
+## Escenarios de Pruebas
+
 ### Estrategias pool de datos a-priori (30 escenarios)
 
 1. Miembros
@@ -33,6 +35,6 @@
 * Editar tag con nombre en formato correcto e imagen en formato incorrecto
 * Editar tag con descripción mayo a 500 caracteres
 
-### Descripción de estrategias usadas
+## Descripción de estrategias usadas
 # Pool de datos a-priori:
 
