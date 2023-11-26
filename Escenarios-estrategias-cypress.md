@@ -39,8 +39,10 @@ Los escenarios probados para generación de datos aleatorios son:
 * 2.11 Ingresar a editar un post, modificar el campo de hora con un formato válido
 * 2.12 Ingresar a editar un post, modificar el campo excerpt con un longitud superior a 300
 * 2.13 Ingresar a editar un post, modificar el campo excerpt con un longitud inferior a 300 caracteres
+* 2.14 Ingresar a editar un post, modificar el campo tag con una longitud superior a 190 caracteres
+* 2.15 Ingresar a editar un post, modificar el campo tag con una longitud inferior a 190 caracteres
 
-### Estrategias pool de datos pseudo-aleatorio
+### Estrategias pool de datos pseudo-aleatorio (Mockaroo)
 
 * 9.2 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de titulo mayor al recomendado con mockaroo
 * 9.3 Se requiere crear un post con especificaciones SEO de metadata para Google con extensión de descripción mayor al recomendado con mockaroo
