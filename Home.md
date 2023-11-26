@@ -12,7 +12,7 @@ E23
 # Semana 7
 [Escenarios y estrategias Cypress 60](Escenarios-estrategias-cypress)
 
-[Escenarios y estrategias Kraken 60](Escenarios-estrategias-cypress)
+[Escenarios y estrategias Kraken 60](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-y-estrategias-Kraken-60)
 
 # Semana 6
 [Funcionalidades de GHOST](Funcionalidades-de-ghost-semana-6)
