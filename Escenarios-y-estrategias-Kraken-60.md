@@ -1,39 +1,41 @@
 ## Escenarios de Pruebas
 
-### Estrategias pool de datos a-priori (30 escenarios)
+### Estrategias pool de datos a-priori y aleatorios (30 escenarios)
 
 1. Miembros
-* Crear Member con nombre y email formato correcto 
-* Crear Member con nombre en formato incorrecto y email en formato correcto 
-* Crear Member con nombre en formato correcto y email en formato incorrecto 
-* Crear Member con nombre y email en formato incorrecto 
+* Crear un Member datos correctos
+* Crear un Member con name incorrecto
+* Crear un Member con email incorrecto
+* Crear un Member con data incorrecta
 * Crear Member con los campos vacíos
-* Crear Member con nombre vacio y email en formato correcto 
-* Crear Member con nombre en formato correcto y email vacio 
+* Crear un Member con solo nombre null
+* Crear un Member con solo email null
 * Crear Member con una nota mayor a 500 caracteres 
-* Editar Member con nombre y email en formato correcto
-* Editar Member con nombre en formato incorrecto y email en formato correcto
-* Editar Member con nombre en formato correcto y email en formato incorrecto
-* Editar Member con nombre y email en formato incorrecto
-* Editar Member con los campos vacíos
-* Editar Member con una nota mayor a 500 caracteres
+* Crear un Member con formatos correctos y editar con formatos correctos
+* Crear un Member con formatos correctos y editar con nombre en formato incorrecto
+* Crear un Member con formatos correctos y editar con email en formato incorrecto
+* Crear un Member con formatos correctos y editar con formato incorrecto
+* Crear un Member con formatos correctos y editar con formato naughty
+* Crear un Member con formatos correctos y editar con formato incorrecto
+* Crear un Member con data Naughty
+* Crear un Member con name Naughty
+
 2. Tags
-* Crear tag con todos los campos vacios
-* Crear tag con nombre vacio y descripción en formato correcto
-* Crear tag con nombre en formato correcto y descripción vacio
-* Crear tag con nombre y color en formato correcto
-* Crear tag con nombre en formato correcto y color en formato incorrecto
-* Crear tag con nombre e imagen en formato correcto
-* Crear tag con nombre en formato correcto e imagen en formato incorrecto
-* Crear tag con descripción mayo a 500 caracteres
+* Crear nuevo tag con data vacia
+* Crear nuevo tag con data en formato correcto
+* Crear nuevo tag con name vacio
+* Crear nuevo tag con data en description vacio
+* Crear nuevo tag con color con formato incorrecto
+* Crear nuevo tag con descripcion mayor a 500 caracteres
+* Editar tag con datos correctos
+* Editar tag con color en formato incorrecto
 * Editar tag con todos los campos vacios
-* Editar tag con nombre vacio y descripción en formato correcto
-* Editar tag con nombre en formato correcto y descripción vacio
-* Editar tag con nombre y color en formato correcto
-* Editar tag con nombre en formato correcto y color en formato incorrecto
-* Editar tag con nombre e imagen en formato correcto
-* Editar tag con nombre en formato correcto e imagen en formato incorrecto
-* Editar tag con descripción mayo a 500 caracteres
+* Editar tag con description mayor a 500 caracteres
+* Editar tag con nombre vacio
+* Crear nuevo tag data naughty
+* Crear nuevo tag con nombre naughtyr
+* Crear nuevo tag con nombre naughty
+* Editar tag con descripción mayor a 500 caracteres
 
 ## Descripción de estrategias usadas
 ### Pool de datos a-priori:
