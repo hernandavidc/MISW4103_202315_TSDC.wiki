@@ -29,7 +29,6 @@ Para la estrategia de pool de datos a-priori, se implementó a través de dos en
 * 0.2 Login con campos vacíos
 * 0.3 Login con contraseña incorrecta
 * 0.4 Login exitoso
-
 * 2.4 Ingresar a editar un post, modificar el campo post URL con un formato inválido y validar que corrija el formato
 * 2.5 Ingresar a editar un post, modificar el campo post URL con un formato válido y validar que se mantenga el formato
 * 2.6 Ingresar a editar un post, modificar el campo publish date con una fecha inválida
