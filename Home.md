@@ -9,6 +9,9 @@ E23
 - Lucia Colorado - m.colorado@uniandes.edu.co
 - Alejandro Colorado - c.colorado@uniandes.edu.co
 
+# Semana 8
+[Documento estrategia final](Documento-estrategia-final)
+
 # Semana 7
 [Escenarios y estrategias Cypress 64](Escenarios-estrategias-cypress)
 
