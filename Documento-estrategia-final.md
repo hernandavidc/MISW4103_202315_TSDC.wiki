@@ -97,7 +97,7 @@ La calidad del software es un pilar fundamental para el éxito de cualquier plat
 
 * Disponibilidad: 8 horas por semana durante 8 semanas. 
 
-**Plan de distribución de tareas:** 
+**_Plan de distribución de tareas:_** 
 
 **Semana 1:** Todos los testers colaborarán en la definición de casos de prueba, escenarios y entornos de trabajo basados en su experiencia, especialización y presupuesto. 
 
