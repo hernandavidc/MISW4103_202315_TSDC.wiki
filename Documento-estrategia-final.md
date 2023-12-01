@@ -66,7 +66,22 @@ La calidad del software es un pilar fundamental para el éxito de cualquier plat
 Describir brevemente la experiencia previa del conjunto de personas que harán parte del periodo de pruebas, esto nos permitirá aprovechar las capacidades de cada una de estas personas y obtener el mejor resultado. Adicionalmente, se debe especificar el tiempo disponible de las personas para el proceso de pruebas.
 
 ### 2.3.2.	Recursos Computacionales
-Listar los dispositivos y las capacidades computaciones de los componentes físicos con los que se cuenta para realizar las pruebas: computadores, servidores, dispositivos móviles, dispositivos de grabación, dispositivos externos para la realización de pruebas.
+Se hace presente en este apartado que como limitante financiera no se cuenta con dinero para recursos computacionales, se plantea aprovechar programas y beneficios de proveedores para cumplir con este requerimiento. 
+
+* Maquinas personales de trabajo: 
+ * Proveedor: contratista, es su máquina principal de trabajo. 
+ * Especificaciones mínimas: Procesador Intel Core i5, 8 de RAM, SSDs de 256 GB. 
+ * Uso: desarrollo y ejecución de pruebas automatizadas, pruebas manuales, documentación y análisis de resultados. 
+
+* Servidores / maquinas hosteadas: 
+ * Proveedor: AWS – EC2 
+ * Especificaciones: Dependiendo del tipo de instancia EC2 elegida dentro de la capa gratuita, podría incluir 1 GB de RAM, CPU basada en Intel Xeon, y 30 GB de almacenamiento. 
+ * Uso: Bajo necesidad del ingeniero, despliegue y pruebas de Ghost, ejecución de pruebas de carga y ejecución trabajos programados. 
+
+* Dispositivos Móviles: 
+ * Proveedor: contratista. 
+ * Tipos: Smartphones y tablets que ya posee el equipo, abarcando distintos sistemas operativos (iOS, Android). 
+ * Uso: Pruebas de compatibilidad y pruebas de interfaz (Web) de usuario en dispositivos móviles. 
 
 Es necesario poder tener en cuenta las restricciones con las que se cuenta frente a la infraestructura previamente mencionada, de esta forma se puede planear mejor de qué forma se usara cada recurso.
 
