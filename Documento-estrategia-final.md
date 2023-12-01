@@ -112,10 +112,10 @@ Una vez analizadas las funcionalidades y seleccionado los escenarios de pruebas,
 
 Participantes | Rol | Responsabilidad | Tiempos
 -- | -- | -- | --
-Tester senior 1 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Manejo de Staff Subscripción a Newsletter | 64 horas
-Tester senior 2 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Manejo de Themes | 64 horas
-Tester senior 3 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Configuración General | 64 horas
-Tester senior 4 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Code Injection Edición de perfil | 64 horas
+Tester senior 1 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: <ul> <li>Manejo de Staff Subscripción a Newsletter</li><li> </li></ul> | 64 horas
+Tester senior 2 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: <ul> <li>Manejo de Themes </li></ul> | 64 horas
+Tester senior 3 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: <ul> <li> Configuración General </li></ul>| 64 horas
+Tester senior 4 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: <ul> <li> Code Injection </li><li>Edición de perfil </li></ul>| 64 horas
 
 
 
