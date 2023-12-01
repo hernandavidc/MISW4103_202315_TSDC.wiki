@@ -105,27 +105,17 @@ La calidad del software es un pilar fundamental para el éxito de cualquier plat
 
 **Semana 8:** Revisión de resultados, realización de pruebas adicionales según sea necesario, y documentación de hallazgos y recomendaciones. 
 
-Salarios 
-
-https://www.glassdoor.com.ar/Sueldos/bogota-qa-tester-sueldo-SRCH_IL.0,6_IM1064_KO7,16.htm#:~:text=El%20sueldo%20promedio%20de%20QA,000%20y%20COP%203.600.000. 
-
-https://co.talent.com/salary?job=senior+qa 
-
-https://co.indeed.com/career/tester/salaries 
-
-https://co.computrabajo.com/salarios/tester-qa 
-
-En base a las fuentes de glassdoor, talent, indeed y computrabajo, un tester experimentado en Colombia puede estar devengando un salario de 6.127.415 COP al mes, por hora está ganando alrededor de 30.647 COP 
+En base a las fuentes de Glassdoor, Indeed y Computrabajo, un tester experimentado en Colombia puede estar devengando un salario aproximado por hora de 45.000 COP 
 
 Una vez analizadas las funcionalidades y seleccionado los escenarios de pruebas, se repartirán las funcionalidades entre las personas senior para ejecutar durante las 8 semanas, los tiempos no solo incluye la realización de las pruebas ya sean manuales o automatizadas, sino que también incluyen la documentación, configuración, entre otras actividades que se describirán más a detalle en la sección de distribución de esfuerzos: 
 
 
 Participantes | Rol | Responsabilidad | Tiempos
 -- | -- | -- | --
-Tester senior 1 ($30.647 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Manejo de Staff Subscripción a Newsletter | 64 horas
-Tester senior 2 ($30.647 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Manejo de Themes | 64 horas
-Tester senior 3 ($30.647 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Configuración General | 64 horas
-Tester senior 4 ($30.647 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Code Injection Edición de perfil | 64 horas
+Tester senior 1 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Manejo de Staff Subscripción a Newsletter | 64 horas
+Tester senior 2 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Manejo de Themes | 64 horas
+Tester senior 3 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Configuración General | 64 horas
+Tester senior 4 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: Code Injection Edición de perfil | 64 horas
 
 
 
