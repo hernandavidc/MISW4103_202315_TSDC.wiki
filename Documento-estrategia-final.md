@@ -86,7 +86,7 @@ Se hace presente en este apartado que como limitante financiera no se cuenta con
 Es necesario poder tener en cuenta las restricciones con las que se cuenta frente a la infraestructura previamente mencionada, de esta forma se puede planear mejor de qué forma se usara cada recurso.
 
 ### 2.3.3.	Recursos Económicos para la contratación de servicios/personal:
-En algunos proyectos se cuenta con recursos económicos específicamente dedicados para tercerizar tareas, se deben presentar en esta sección para no ejecutar internamente dichas tareas.
+Según lo descrito en el punto 2.3.1. y basado en el fichero de análisis de mercado ( [Análisis de mercado.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/d_pareja_uniandes_edu_co/EewtM3Q_hqpGsbzuhxrDo20BX8M4k_Igce-Yj4YC7lU50g?e=H8CsCF) ) se presupuesta un valor de $45.000 COP en promedio para un ingeniero automatizador senior, se plantea un total de $0 para los servicios externos y de recursos computacionales (se va a hacer el uso de la capa gratuita de AWS, pero esta tiene vigencia de 12 meses).
 
 ## 2.4.	TNT (Técnicas, Niveles y Tipos) de pruebas:
 Se deben especificar las técnicas, los niveles y los tipos de pruebas a utilizar teniendo en cuenta lo previamente establecido. Se debe especificar la relación entre lo reportado en esta sección y los objetivos especificados en Sec. 2.1. Es suficiente mencionar el objetivo que se esta abordando con cada técnica seleccionada.
