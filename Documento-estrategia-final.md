@@ -105,7 +105,7 @@ La calidad del software es un pilar fundamental para el éxito de cualquier plat
 
 **Semana 8:** Revisión de resultados, realización de pruebas adicionales según sea necesario, y documentación de hallazgos y recomendaciones. 
 
-En base a las fuentes de Glassdoor, Indeed y Computrabajo, un tester experimentado en Colombia puede estar devengando un salario aproximado por hora de 45.000 COP 
+En base a las fuentes de Glassdoor, Indeed y Computrabajo, un tester experimentado en Colombia puede estar devengando un salario aproximado por hora de 45.000 COP ( [Análisis de mercado.xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/d_pareja_uniandes_edu_co/EewtM3Q_hqpGsbzuhxrDo20BX8M4k_Igce-Yj4YC7lU50g?e=H8CsCF) )
 
 Una vez analizadas las funcionalidades y seleccionado los escenarios de pruebas, se repartirán las funcionalidades entre las personas senior para ejecutar durante las 8 semanas, los tiempos no solo incluye la realización de las pruebas ya sean manuales o automatizadas, sino que también incluyen la documentación, configuración, entre otras actividades que se describirán más a detalle en la sección de distribución de esfuerzos: 
 
