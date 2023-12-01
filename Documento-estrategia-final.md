@@ -144,5 +144,42 @@ Según lo descrito en el punto 2.3.1. y basado en el fichero de análisis de mer
 
 ## 2.4.	TNT (Técnicas, Niveles y Tipos) de pruebas:
 Se deben especificar las técnicas, los niveles y los tipos de pruebas a utilizar teniendo en cuenta lo previamente establecido. Se debe especificar la relación entre lo reportado en esta sección y los objetivos especificados en Sec. 2.1. Es suficiente mencionar el objetivo que se esta abordando con cada técnica seleccionada.
+
 ## 2.5.	Distribución de Esfuerzo
-Describa la distribución de esfuerzo que planea utilizar durante esta etapa de pruebas. Dada la metodología del curso, mencione los momentos en los que planea ejecutar esta estrategia. En esta distribución se debe describir la asignación de recursos del presupuesto de pruebas y tiempo a las actividades mencionadas en 2.4
+Se plantea una distribución de pirámide de automatización.  
+
+### Objetivo 1: Priorizar la automatización de pruebas en áreas que ofrezcan los mayores beneficios en términos de reducción de tiempo y esfuerzo a largo plazo. 
+
+Recurso | Actividad | Tiempo - Horas 
+--- | --- | --- 
+Tester 1 | Definir casos de prueba, escenarios y entornos de trabajo | 8 
+Tester 2 | Definir casos de prueba, escenarios y entornos de trabajo | 8 
+Tester 3 | Definir casos de prueba, escenarios y entornos de trabajo | 8 
+Tester 4 | Definir casos de prueba, escenarios y entornos de trabajo y preparación de la infraestructura de pruebas | 8 
+ 
+### Objetivo 2: Realizar pruebas manuales y de reconocimiento para 'Manejo de Themes'.  
+
+Recurso | Actividad | Tiempo - Horas  
+--- | --- | ---  
+Tester 1 | Pruebas E2E para 'Manejo de themes para el blog | 8  
+Tester 2 | Pruebas manuales y de reconocimiento para 'Manejo de themes' | 16  
+Tester 3 | Pruebas VRT y UI para 'Manejo de themes' | 8  
+Tester 4 | Pruebas de seguridad y automatización para 'Manejo de themes' | 8 
+
+### Objetivo 3: Automatizar pruebas para los diferentes espacios donde se hace 'Subscripción a Newsletter'. 
+
+Recurso | Actividad | Tiempo - Horas   
+--- | --- | ---   
+Tester 1 | Pruebas E2E para 'Subscripción a newsletter' | 8   
+Tester 2 | Pruebas manuales para 'Subscripción a newsletter'| 8   
+Tester 3 | Pruebas VRT y UI para 'Subscripción a newsletter' | 8   
+Tester 4 | Pruebas de seguridad y automatización para 'Subscripción a newsletter' | 16 
+
+### Objetivo 4: Implementar pruebas E2E para 'Manejo de Staff', automatizando al menos 5 escenarios principales de uso del staff. 
+
+Recurso | Actividad | Tiempo - Horas   
+--- | --- | ---   
+Tester 1 | Pruebas E2E para ' Manejo de Staff ' | 16  
+Tester 2 | Pruebas de reconocimiento para 'Manejo de staff' | 8   
+Tester 3 | Pruebas VRT y UI para 'Manejo de staff' | 8   
+Tester 4 | Pruebas de seguridad y automatización para 'Manejo de staff ' | 8 
