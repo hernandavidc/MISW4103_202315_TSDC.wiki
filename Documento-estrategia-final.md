@@ -45,7 +45,15 @@ https://drive.google.com/file/d/111UcFCiRByvzPaHEC08mX5hFbV_CLix6/view?usp=shari
 # 2.	 Contexto de la estrategia de pruebas
 
 ## 2.1.	Objetivos:
-Establecer cuáles son los objetivos que se esperan alcanzar durante el periodo de pruebas. Por ejemplo, si el enfoque es en la parte funcional o no funcional; si el enfoque es alcanzar cobertura de código o detectar defectos; si las pruebas son exploratorias o no.
+La calidad del software es un pilar fundamental para el éxito de cualquier plataforma, y Ghost no es una excepción. A medida que Ghost continúa evolucionando, es imperativo que mantengamos un alto nivel de confianza en su funcionalidad, rendimiento y seguridad. Para lograr esto, es crucial tener una estrategia de pruebas bien definida y objetivos claros que guíen nuestros esfuerzos de aseguramiento de la calidad. 
+
+1. Priorizar la automatización de pruebas en áreas que ofrezcan los mayores beneficios en términos de reducción de tiempo y esfuerzo a largo plazo. 
+1. Realizar pruebas manuales y de reconocimiento para 'Manejo de Themes'. 
+1. Automatizar pruebas para los diferentes espacios donde se hace 'Subscripción a Newsletter'. 
+1. Implementar pruebas E2E para 'Manejo de Staff', automatizando al menos 5 escenarios principales de uso del staff. 
+1. Realizar pruebas E2E y VRT para 'Configuración General', las pruebas VRT se deben hacer en dos navegadores que son Chrome y Firefox. 
+1. Validar la funcionalidad de 'Code Injection' bajo diferentes escenarios de prueba. 
+1. Documentar los procesos y pruebas realizadas durante la ejecución de la estrategia. 
 
 ## 2.2.	Duración de la iteración de pruebas:
 - 8 Semanas de esfuerzo
