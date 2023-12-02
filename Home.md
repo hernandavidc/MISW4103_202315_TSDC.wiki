@@ -12,6 +12,9 @@ E23
 # Semana 8
 [Documento estrategia final](Documento-estrategia-final)
 
+### Resultados
+[Ejecución Monkey y Ripper](resultados-monkey-ripper)
+
 # Semana 7
 [Escenarios y estrategias Cypress 64](Escenarios-estrategias-cypress)
 
