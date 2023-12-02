@@ -145,6 +145,9 @@ Según lo descrito en el punto 2.3.1. y basado en el fichero de análisis de mer
 ## 2.4.	TNT (Técnicas, Niveles y Tipos) de pruebas:
 Se deben especificar las técnicas, los niveles y los tipos de pruebas a utilizar teniendo en cuenta lo previamente establecido. Se debe especificar la relación entre lo reportado en esta sección y los objetivos especificados en Sec. 2.1. Es suficiente mencionar el objetivo que se esta abordando con cada técnica seleccionada.
 
+Nivel| Tipo| Técnica | Objetivo
+--- | --- | ---  | --- 
+
 ## 2.5.	Distribución de Esfuerzo
 Se plantea una distribución de pirámide de automatización.  
 
