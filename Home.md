@@ -14,6 +14,7 @@ E23
 
 ### Resultados
 [Ejecución Monkey y Ripper](resultados-monkey-ripper)
+[Ejecución VRT](ejecucion-vrt)
 
 # Semana 7
 [Escenarios y estrategias Cypress 64](Escenarios-estrategias-cypress)
