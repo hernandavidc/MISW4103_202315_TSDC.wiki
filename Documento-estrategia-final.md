@@ -54,6 +54,7 @@ La calidad del software es un pilar fundamental para el éxito de cualquier plat
 1. Realizar pruebas E2E y VRT para 'Configuración General', las pruebas VRT se deben hacer en dos navegadores que son Chrome y Firefox. 
 1. Validar la funcionalidad de 'Code Injection' bajo diferentes escenarios de prueba. 
 1. Documentar los procesos y pruebas realizadas durante la ejecución de la estrategia. 
+1. Evaluar las funcionalidades mas importantes considerando escenarios negativos y positivos, implementando estrategias de generación de datos de prueba.
 
 ## 2.2.	Duración de la iteración de pruebas:
 - 8 Semanas de esfuerzo
