@@ -146,8 +146,19 @@ Según lo descrito en el punto 2.3.1. y basado en el fichero de análisis de mer
 ## 2.4.	TNT (Técnicas, Niveles y Tipos) de pruebas:
 Se deben especificar las técnicas, los niveles y los tipos de pruebas a utilizar teniendo en cuenta lo previamente establecido. Se debe especificar la relación entre lo reportado en esta sección y los objetivos especificados en Sec. 2.1. Es suficiente mencionar el objetivo que se esta abordando con cada técnica seleccionada.
 
+1. Crear y realizar pruebas manuales exploratorias para conocer e identificar los estados y vistas , para identificar diferencias en funcionalidades en la nueva versión.
+
+2. Ejecutar y analizar pruebas E2E usando Cypress y Kraken para validar las funcionalidades y el flujo en un ambiente cercano al real.
+
+3. Ejecutar y analizar pruebas de regresión visual usando backstop.js y resembleJs basándose en los resultados de las pruebas E2E para identificar cambios en la interfaz VRT.
+
+4. Crear y realizar pruebas manuales exploratorias para conocer e identificar los estados y vistas, teniendo en cuenta el resultado de las pruebas regresión visual. 
+
 Nivel| Tipo| Técnica | Objetivo
---- | --- | ---  | --- 
+Sistema | Caja Negra | Pruebas Manuales | 4
+Sistema | Caja Negra | Pruebas de reconocimiento con Monkeys and Rippers | 1
+Sistema | Caja Negra | Automatización Cypress y Kraken  | 2
+Sistema | Caja Negra | Automatización Backstop.js y Resemble JS VRT | 3
 
 ## 2.5.	Distribución de Esfuerzo
 Se plantea una distribución de pirámide de automatización.  
