@@ -197,3 +197,4 @@ Tester 4 | Pruebas de seguridad y automatización para 'Manejo de staff ' | 8
 
 # Resultados Semana 1
 [Ejecución Monkey y Ripper](resultados-monkey-ripper)
+[Análisis ejecución VRT](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/ejecucion-vrt)
