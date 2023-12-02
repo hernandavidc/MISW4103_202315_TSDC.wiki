@@ -196,5 +196,6 @@ Tester 4 | Pruebas de seguridad y automatización para 'Manejo de staff ' | 8
 ## 3.5   Pruebas de Generación de Datos (Mockaroo, Faker, etc)
 
 # Resultados Semana 1
+[Readme semana 8](https://github.com/hernandavidc/MISW4103_202315_TSDC/blob/main/cypress-5.71/README.md) <br>
 [Ejecución Monkey y Ripper](resultados-monkey-ripper) <br>
 [Análisis ejecución VRT](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/ejecucion-vrt)
