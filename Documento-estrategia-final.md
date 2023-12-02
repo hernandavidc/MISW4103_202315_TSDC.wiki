@@ -155,6 +155,7 @@ Se deben especificar las técnicas, los niveles y los tipos de pruebas a utiliza
 4. Crear y realizar pruebas manuales exploratorias para conocer e identificar los estados y vistas, teniendo en cuenta el resultado de las pruebas regresión visual. 
 
 Nivel| Tipo| Técnica | Objetivo
+--- | --- | ---  | ---
 Sistema | Caja Negra | Pruebas Manuales | 4
 Sistema | Caja Negra | Pruebas de reconocimiento con Monkeys and Rippers | 1
 Sistema | Caja Negra | Automatización Cypress y Kraken  | 2
