@@ -13,7 +13,7 @@ E23
 [Documento estrategia final](Documento-estrategia-final)
 
 ### Resultados
-[Ejecución Monkey y Ripper](resultados-monkey-ripper)
+[Ejecución Monkey y Ripper](resultados-monkey-ripper) <br>
 [Ejecución VRT](ejecucion-vrt)
 
 # Semana 7
