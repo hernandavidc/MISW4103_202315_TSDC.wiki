@@ -187,3 +187,10 @@ Tester 1 | Pruebas E2E para ' Manejo de Staff ' | 16
 Tester 2 | Pruebas de reconocimiento para 'Manejo de staff' | 8   
 Tester 3 | Pruebas VRT y UI para 'Manejo de staff' | 8   
 Tester 4 | Pruebas de seguridad y automatización para 'Manejo de staff ' | 8 
+
+# 3.	Inventario de Escenarios de Prueba
+## 3.1   Pruebas Manuales
+## 3.2   Pruebas de Reconocimiento (Monkeys y rippers)
+## 3.3   Pruebas de Extremo a Extremo (Kraken y Cypress)
+## 3.4   Pruebas de Regresión Lineal
+## 3.5   Pruebas de Generación de Datos (Mockaroo, Faker, etc)
