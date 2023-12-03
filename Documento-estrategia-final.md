@@ -212,11 +212,12 @@ Tester 2 | Pruebas de reconocimiento para 'Manejo de staff' | 8
 Tester 3 | Pruebas VRT y UI para 'Manejo de staff' | 8   
 Tester 4 | Pruebas de seguridad y automatización para 'Manejo de staff ' | 8 
 
-# 3.	Inventario de Escenarios de Prueba
+# 3.	Estrategias de Pruebas
 ## 3.1   Pruebas Manuales
 [Inventario de Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/c_colorado_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B9FF22B91-9455-47B4-BDDE-7B805160A31E%7D&file=inventario-pruebas-exploratorias.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&web=1)
 ## 3.2   Pruebas de Reconocimiento (Monkeys y rippers)
 [Pruebas en Monkeys y rippers](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Resultados-monkey-ripper)
+[Comparación de Pruebas](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Pro-y-Contras-Monkey-y-RIPuppet)
 ## 3.3   Pruebas de Extremo a Extremo (Kraken y Cypress)
 [Pruebas en Kraken](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-y-estrategias-Kraken-60)
 [Pruebas en Cypress](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-estrategias-cypress)
