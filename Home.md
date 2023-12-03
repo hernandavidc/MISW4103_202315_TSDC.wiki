@@ -11,6 +11,7 @@ E23
 
 # Semana 8
 [Documento estrategia final](Documento-estrategia-final)
+[Pros y contras VRT](pros-contras)
 
 ### Resultados
 [Ejecución Monkey y Ripper](resultados-monkey-ripper) <br>
