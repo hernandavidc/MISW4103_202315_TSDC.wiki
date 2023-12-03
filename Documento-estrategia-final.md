@@ -181,6 +181,8 @@ Sistema | Caja Negra | Automatización Data a priori y data aleatoria VRT | 5
 ## 2.5.	Distribución de Esfuerzo
 Se plantea una distribución de pirámide de automatización.  
 
+[Planner de tareas por semana](https://uniandes-my.sharepoint.com/:x:/r/personal/c_colorado_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B2B22BF3C-426C-40A8-9E09-C4A25A28A50D%7D&file=Estrategia%20de%20Pruebas%20%E2%80%93%20Semana%208.xlsx&action=default&mobileredirect=true)
+
 ### Objetivo 1: Priorizar la automatización de pruebas en áreas que ofrezcan los mayores beneficios en términos de reducción de tiempo y esfuerzo a largo plazo. 
 
 Recurso | Actividad | Tiempo - Horas 
