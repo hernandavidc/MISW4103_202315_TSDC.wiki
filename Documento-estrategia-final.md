@@ -118,7 +118,7 @@ Tester senior 2 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de
 Tester senior 3 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: <ul> <li> Configuración General </li></ul>| 64 horas
 Tester senior 4 (45.000 COP / hora) | Ingeniero automatizador Senior | Lista de funciones core de "Ghost" de las cuales es responsable: <ul> <li> Code Injection </li><li>Edición de perfil </li></ul>| 64 horas
 
-
+**Nota:** Si bien existen asignaciones de las funcionalidades, un tester puede aportar en la realización de una funcionalidad asignada, a otro tester.
 
 ### 2.3.2.	Recursos Computacionales
 Se hace presente en este apartado que como limitante financiera no se cuenta con dinero para recursos computacionales, se plantea aprovechar programas y beneficios de proveedores para cumplir con este requerimiento. 
