@@ -10,7 +10,7 @@ E23
 - Alejandro Colorado - c.colorado@uniandes.edu.co
 
 # Semana 8
-[Documento estrategia final](Documento-estrategia-final)
+[Documento estrategia final](Documento-estrategia-final) <br>
 [Pros y contras VRT](pros-contras)
 
 ### Resultados
