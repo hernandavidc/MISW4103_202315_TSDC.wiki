@@ -214,6 +214,7 @@ Tester 4 | Pruebas de seguridad y automatización para 'Manejo de staff ' | 8
 
 # 3.	Inventario de Escenarios de Prueba
 ## 3.1   Pruebas Manuales
+[Inventario de Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/c_colorado_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B9FF22B91-9455-47B4-BDDE-7B805160A31E%7D&file=inventario-pruebas-exploratorias.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&web=1)
 ## 3.2   Pruebas de Reconocimiento (Monkeys y rippers)
 ## 3.3   Pruebas de Extremo a Extremo (Kraken y Cypress)
 ## 3.4   Pruebas de Regresión Lineal
