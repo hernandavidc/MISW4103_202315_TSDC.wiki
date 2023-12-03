@@ -112,7 +112,7 @@ La calidad del software es un pilar fundamental para el éxito de cualquier plat
 
 **_Plan de distribución de tareas:_** 
 
-**Semana 1:** Todos los testers colaborarán en la definición de casos de prueba, escenarios y entornos de trabajo basados en su experiencia, especialización y presupuesto. 
+**Semana 1:** Todos los testers colaborarán en la definición de casos de prueba, escenarios y entornos de trabajo basados en su experiencia, especialización y presupuesto, además, se avanzarán con las pruebas e2e, VRT y de reconocimiento para la suscripción a Newsletter. 
 
 **Semanas 2 – 7:** Ejecución de pruebas, se llevará a cabo por cada tester enfocado en su área de especialización. 
 
