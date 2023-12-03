@@ -11,6 +11,18 @@ Ghost es una plataforma de blogging profesional de código abierto, construida s
 
 ## 1.4.	Funcionalidades Core:
 
+- Crear Page
+- Editar Page
+- Borrar Page
+- Crear Tag
+- Editar Tag
+- Borrar Tag
+- Crear post
+- Editar Post
+- Borrar a post
+- Crear Post Inmediatamente
+- Crear Post Programado
+- Registro e inicio de Seción
 - Subscripción a newsletter
 - Manejo de staff
 - Manejo de themas para el blog
