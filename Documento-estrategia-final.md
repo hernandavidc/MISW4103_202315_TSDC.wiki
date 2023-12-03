@@ -220,8 +220,10 @@ Tester 4 | Pruebas de seguridad y automatización para 'Manejo de staff ' | 8
 [Pruebas en Kraken](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-y-estrategias-Kraken-60)
 [Pruebas en Cypress](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-estrategias-cypress)
 ## 3.4   Pruebas de Regresión Lineal
+[RVT](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/ejecucion-vrt#vrt-con-resemble)
 ## 3.5   Pruebas de Generación de Datos (Mockaroo, Faker, etc)
-
+[Pruebas de Generacion de Datos con Kraken](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-y-estrategias-Kraken-60)
+[Pruebas de Generacion de Datos con Cypress](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-estrategias-cypress)
 # Resultados Semana 1
 [Readme semana 8](https://github.com/hernandavidc/MISW4103_202315_TSDC/blob/main/cypress-5.71/README.md) <br>
 [Ejecución Monkey y Ripper](resultados-monkey-ripper) <br>
