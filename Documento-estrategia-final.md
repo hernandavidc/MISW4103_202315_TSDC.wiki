@@ -168,12 +168,15 @@ Se deben especificar las técnicas, los niveles y los tipos de pruebas a utiliza
 
 4. Crear y realizar pruebas manuales exploratorias para conocer e identificar los estados y vistas, teniendo en cuenta el resultado de las pruebas regresión visual. 
 
+5. Ejecutar y analizar pruebas E2E usando Cypress y Kraken para validar las funcionalidades y el flujo en un ambiente cercano al real. Con Data Apriori y data aleatoria 
+
 Nivel| Tipo| Técnica | Objetivo
 --- | --- | ---  | ---
 Sistema | Caja Negra | Pruebas Manuales | 4
 Sistema | Caja Negra | Pruebas de reconocimiento con Monkeys and Rippers | 1
 Sistema | Caja Negra | Automatización Cypress y Kraken  | 2
 Sistema | Caja Negra | Automatización Backstop.js y Resemble JS VRT | 3
+Sistema | Caja Negra | Automatización Data a priori y data aleatoria VRT | 5
 
 ## 2.5.	Distribución de Esfuerzo
 Se plantea una distribución de pirámide de automatización.  
