@@ -31,7 +31,7 @@ Ghost es una plataforma de blogging profesional de código abierto, construida s
 - Configuración general > Title & description
 - Configuración general > Validar publication language
 - Advanced > Code injection
-
+[Escenarios](https://github.com/hernandavidc/MISW4103_202315_TSDC/wiki/Escenarios-funcionalidades)
 
 ## 1.5.	Diagrama de Arquitectura:
 Se comparte el [Link de la arquitectura de Ghost](https://uniandes-my.sharepoint.com/:i:/g/personal/hd_alvarez_uniandes_edu_co/ESaVdujOj4BLpTkDB1oLvQoB1hHk1KEd6P6eEWI6opstPQ?e=iMPcEx) disponible en el OneDrive de la universidad.
